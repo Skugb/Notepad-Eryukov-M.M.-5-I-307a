@@ -1,0 +1,10 @@
+C:\Users\copyt\source\repos\NotepadApp\Eryukov M.M. (5) I-307a Notepad\obj\Debug\Eryukov M.M. (5) I-307a Notepad.csproj.AssemblyReference.cache
+C:\Users\copyt\source\repos\NotepadApp\Eryukov M.M. (5) I-307a Notepad\obj\Debug\Eryukov_M.M._5__I_307a_Notepad.Properties.Resources.resources
+C:\Users\copyt\source\repos\NotepadApp\Eryukov M.M. (5) I-307a Notepad\obj\Debug\Eryukov M.M. (5) I-307a Notepad.csproj.GenerateResource.cache
+C:\Users\copyt\source\repos\NotepadApp\Eryukov M.M. (5) I-307a Notepad\obj\Debug\Eryukov M.M. (5) I-307a Notepad.csproj.CoreCompileInputs.cache
+C:\Users\copyt\source\repos\NotepadApp\Eryukov M.M. (5) I-307a Notepad\bin\Debug\Eryukov_M.M._5__I_307a_Notepad.exe.config
+C:\Users\copyt\source\repos\NotepadApp\Eryukov M.M. (5) I-307a Notepad\bin\Debug\Eryukov_M.M._5__I_307a_Notepad.exe
+C:\Users\copyt\source\repos\NotepadApp\Eryukov M.M. (5) I-307a Notepad\bin\Debug\Eryukov_M.M._5__I_307a_Notepad.pdb
+C:\Users\copyt\source\repos\NotepadApp\Eryukov M.M. (5) I-307a Notepad\obj\Debug\Eryukov_M.M._5__I_307a_Notepad.exe
+C:\Users\copyt\source\repos\NotepadApp\Eryukov M.M. (5) I-307a Notepad\obj\Debug\Eryukov_M.M._5__I_307a_Notepad.pdb
+C:\Users\copyt\source\repos\NotepadApp\Eryukov M.M. (5) I-307a Notepad\obj\Debug\NotepadApp.Form1.resources
